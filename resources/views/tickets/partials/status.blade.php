@@ -1,0 +1,2 @@
+@php($statusStyles = ['open' => 'bg-blue-50 text-blue-700', 'in_progress' => 'bg-teal-50 text-teal-700', 'pending' => 'bg-amber-50 text-amber-700', 'resolved' => 'bg-emerald-50 text-emerald-700', 'closed' => 'bg-slate-100 text-slate-600'])
+<span class="status-badge {{ $statusStyles[$status] ?? 'bg-slate-100 text-slate-600' }}"><span class="h-1.5 w-1.5 rounded-full bg-current"></span>{{ \App\Models\Ticket::STATUSES[$status] ?? $status }}</span>
